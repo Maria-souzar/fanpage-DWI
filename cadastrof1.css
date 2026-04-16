@@ -1,0 +1,52 @@
+#cadastro {
+    margin: 0;
+      padding: 0;
+      font-family: poppins;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-image: url('carros.webp'); 
+      background-size: cover;
+      background-position: center;
+      font-family: poppins;
+}
+
+#cadastro1 {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    font-family: poppins;
+    border: 2px solid darkred;
+    border-radius: 10px;
+    width: 200px;
+}
+
+#botaocadastro {
+    background-color: rgb(255, 0, 0);
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: poppins;
+    font-size: 16px;
+}
+
+#botaocadastro:hover{
+    background-color: rgb(165, 7, 7);
+}
+
+#botaolimpar {
+    background-color: rgb(165, 7, 7);
+    color: white;
+    padding: 10px;
+    border: none;
+    font-family: poppins;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#botaolimpar:hover{
+    background-color: rgb(255, 0, 0);
+}

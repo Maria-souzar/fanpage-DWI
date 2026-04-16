@@ -1,0 +1,183 @@
+.topo {
+    position: absolute;
+    top: -20px;
+    left: 2%;
+    width: 200px;
+}
+
+body {
+  background-color: rgb(0, 0, 0);
+  color: rgb(255, 253, 253);
+}
+
+p {
+    font-family: poppins;
+    font-size: 18px;
+}
+
+.botao {
+    position: absolute;
+    top: 35px;
+    right: 35px;
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px 20px;
+    background-color:rgb(165, 7, 7);
+    color: white;
+    border-radius: 15px;
+    font-family: Poppins;
+}
+
+.botao:hover {
+    background-color: rgb(129, 0, 0);
+}
+
+.botao2 {
+    position: absolute;
+    display: inline-block;
+    text-decoration: none;
+    top: 35px;
+    right: 190px;
+    padding: 10px 20px;
+    background-color: #bc0f0f;
+    color: rgb(255, 255, 255);
+    border-radius: 15px;
+    font-family:  Poppins;
+}
+
+.botao2:hover {
+    background-color: rgb(127, 13, 13);
+}
+
+    nav a {
+      color: rgb(255, 255, 255);
+      font-family: poppins;
+      text-decoration: none;
+      margin: 5px;
+    }
+
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: rgb(205, 8, 8);
+  text-decoration: none;
+  display: flex;
+  gap: 15px;
+  margin-left: 550px;
+}
+
+nav ul a:hover{
+  color: red;
+  text-decoration: underline;
+}
+
+h1 {
+    font-family:  Poppins;
+    color: darkred;
+    display: inline-block;
+    padding: 10px 20px;
+}
+
+.page1 img{
+    margin-top: 30px;
+    left: 80px;
+    width: 100%;
+    height: 700px;
+    display: block;
+}
+
+.page1 h1{
+    color: rgb(18, 0, 0);
+    font-family: poppins;
+    font-size: 50px;
+    top: 120px;
+    right: 160px;
+    position: absolute;
+}
+
+.page2 img{
+    margin-top: 0px;
+    left: 80px;
+    width: 100%;
+    height: 700px;
+    display: block;
+}
+
+.page2 h1{
+    color: rgb(255, 255, 255);
+    font-family: poppins;
+    font-size: 50px;
+    top: 900px;
+    left: 50px;
+    position: absolute;
+}
+
+.page2 span{
+    color: rgb(255, 0, 0);
+}
+
+.page2 #text{
+    color: rgb(255, 255, 255);
+    font-family: poppins;
+    font-size: 20px;
+    justify-content: center;
+    align-items: center;
+    top: 1110px;
+    left: 80px;
+    position: absolute;
+}
+
+.page3 img{
+    margin-top: 0px;
+    left: 80px;
+    width: 100%;
+    height: 700px;
+    display: block;
+}
+
+.page3 h1{
+    color: rgb(255, 255, 255);
+    font-family: poppins;
+    font-size: 50px;
+    top: 1500px;
+    left: 200px;
+    position: absolute;
+}
+
+.page3 .text2{
+    color: rgb(255, 255, 255);
+    font-family: poppins;
+    font-size: 40px;
+    font-weight: normal;
+    justify-content: center;
+    align-items: center;
+    top: 1700px;
+    left: 80px;
+    position: absolute;
+}
+
+.text2 h3{
+    font-family: poppins;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.button1{
+    position: absolute;
+    top: 300px;
+    left: 550px;
+    text-decoration: none;
+    display: inline-block;
+    padding: 5px 80px;
+    background-color:rgb(165, 7, 7);
+    color: white;
+    font-size: 16px;
+    border-radius: 15px;
+    font-family: Poppins;
+}
+
+.botao1:hover {
+    background-color: rgb(129, 0, 0);
+}
